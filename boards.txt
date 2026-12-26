@@ -1,0 +1,5 @@
+e94e8832d791197290fb2425f53f12b2ae79e81c9caa74ec9a223db5ceb8f13be7fd625a43a82fd758a3497afe5828d969d288e5e10dea4d1e87c978b582b1b6
+hztv boards 1
+version 2
+server 213.32.6.232:7777
+board wj2hxbgt7pzhvr0490ri001ay0hi00 pizza-bilboard-3
