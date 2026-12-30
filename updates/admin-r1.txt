@@ -1,0 +1,8 @@
+71ce66c6d5bb2136803137ad37e81b9e0e2c86c05d399b85d8ca34180116883c11c7d397d6b3eaf6fc3560bcd438897ba659ff76fb02ce1c294c267d54b19f12
+hztv update 1
+edition admin r1
+build 15
+name Beta v1.0
+package 153199 a92f2e516d27d15328adeb8dc43ff219194e493e888ce00c6f50aa38dfbda9fc
+sync no
+news First version that updates itself, after asking you

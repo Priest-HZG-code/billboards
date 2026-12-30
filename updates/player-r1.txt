@@ -1,0 +1,8 @@
+2db4e15705fe331df46a5d9b2822e17ee20f773d6315073aec4ea68bc86acd065e6ec5ed1902a2097ba1b40e6a33d6fd79ebd891a99eb037deb1c9a94b6ffd48
+hztv update 1
+edition player r1
+build 15
+name Beta v1.0
+package 136512 0d6d014f3f6ef6625084b6e8dcad1912d5cdb39aebfa72130b684adc28f6cd99
+sync no
+news First version that updates itself, after asking you
